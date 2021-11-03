@@ -1,4 +1,4 @@
-# Docs
+# Endpoint
 
 The api endpoint is described here.
 
