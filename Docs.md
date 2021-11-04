@@ -56,7 +56,7 @@ Request is wrong
 
 ## ``/download``
 
-This endpoint requests a download from Hitomi Downloader.
+This endpoint requests a download into Hitomi Downloader.
 
 ### Method
 
