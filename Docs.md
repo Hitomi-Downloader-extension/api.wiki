@@ -47,7 +47,7 @@ This endpoint checks if the url is valid for Hitomi Downloader and returns the t
 Returned when invalid.
 
 ```json
-{"error": "not_valied"}
+{"error": "not_valid"}
 ```
 
 Request is wrong
